@@ -1,0 +1,15 @@
+work/
+bin/
+obj/
+.vs/
+*.exe
+*.pdb
+*.log
+*.xml
+*.dat
+*.zip
+*.cur
+*.ani
+*.png
+*.ico
+WiiDesk.status*
