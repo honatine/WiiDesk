@@ -1,10 +1,14 @@
-﻿# WiiDesk 2.0.7 beta
+# WiiDesk 2.0.7 beta
 
-한국어 · [English](#english)
+**[Windows x64 실행 파일 다운로드 · v2.0.7 beta](https://github.com/honatine/WiiDesk/raw/refs/heads/downloads/WiiDesk-2.0.7-Windows.zip)**  |  [English](#english)  |  [MIT](LICENSE)
+
+압축을 풀고 **WiiDesk.exe**를 실행하세요. 별도 빌드는 필요 없습니다. 기존 버전이 실행 중이면 작업표시줄에서 완전 종료한 뒤 실행하세요. 이 빌드에는 디지털 서명이 없습니다.
+
+**AI 사용 안내**  WiiDesk의 설계, 코드 작성, 테스트 및 문서화에 OpenAI Codex를 사용했습니다.
 
 Windows 11 x64에서 Wii 리모컨으로 마우스를 움직이는 비공식 유틸리티입니다. 현재 실기 확인 모델은 Nintendo RVL-CNT-01-TR입니다. 구형 01, 호환 리모컨, 전용 수신기가 있는 바는 확인하지 않았습니다. Nintendo와 관련 없는 독립 프로젝트입니다.
 
-**설치**  GitHub에서 Code → Download ZIP을 누르고 압축을 푼 뒤 build.cmd를 실행하세요. 생성된 WiiDesk.exe를 실행하고 [시작하기](#시작하기)를 따라 하세요.
+**직접 빌드하기**  GitHub에서 Code → Download ZIP을 누르고 압축을 푼 뒤 build.cmd를 실행하세요. 생성된 WiiDesk.exe를 실행하고 [시작하기](#시작하기)를 따라 하세요.
 
 ## 화면 편집과 회전
 
@@ -67,9 +71,15 @@ Windows 11 x64에서 Wii 리모컨으로 마우스를 움직이는 비공식 유
 
 ## English
 
+**[Download WiiDesk 2.0.7 beta for Windows x64](https://github.com/honatine/WiiDesk/raw/refs/heads/downloads/WiiDesk-2.0.7-Windows.zip)**  |  [MIT](LICENSE)
+
+Extract the ZIP and run **WiiDesk.exe**. No build is required. This build is unsigned.
+
+**AI disclosure**  OpenAI Codex assisted with design, implementation, testing and documentation.
+
 WiiDesk is an independent Windows 11 x64 mouse utility tested with a Nintendo RVL-CNT-01-TR. It is not affiliated with Nintendo. Older models, clones and bars with integrated receivers remain unverified.
 
-1. Choose Code → Download ZIP on GitHub, extract the archive and run build.cmd. Quit any older instance from the taskbar menu, then run WiiDesk.exe. Switch language at the top right.
+1. Download the Windows build above and extract it. To build from source instead, choose Code → Download ZIP, extract it and run build.cmd. Quit any older instance from the taskbar menu, then run WiiDesk.exe. Switch language at the top right.
 2. In Connection, use **Test current input** for an active remote. To pair, close the Windows PIN prompt, choose your adapter, press the red SYNC under the battery cover, scan while the LEDs flash and connect the selected remote. Existing pairings are preserved. Cancelling cannot undo a Windows authentication already underway.
 3. Check LED 1 and press A. If there are no reports, wake the remote with A, close competing apps and retry input.
 4. Choose the display. Center the bar above or below it, point at both lights and press A on five targets. B or Esc cancels. For Nunchuk control, let the stick rest at center. D-pad mode needs no accessory.
@@ -111,4 +121,4 @@ On Windows 11 x64, run **build.cmd** from the extracted source folder. The build
 
 Optional switches include --show, --keys, --toggle, --paused and --exit. For local troubleshooting only, --diagnostic writes WiiDesk.status.txt in the working directory for up to 20 minutes. It includes input and pointer data. Do not upload this file. Use the in-app diagnostic preview instead.
 
-This is an unsigned beta. Fresh pairing on another PC, multiple adapters, mixed DPI layouts and extended real-world drag sessions still need validation. No public distribution license has been selected.
+This is an unsigned beta. Fresh pairing on another PC, multiple adapters, mixed DPI layouts and extended real-world drag sessions still need validation. WiiDesk is licensed under the [MIT License](LICENSE). Third-party cursors are subject to their own terms.
